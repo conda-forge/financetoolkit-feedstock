@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: financetoolkit
-  version: "2.4.5"
+  version: "2.4.6"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/financetoolkit-${{ version }}.tar.gz
-  sha256: a535e43bfcad8c246d0d231ccb635ab42dffebdf58b5381d149856451aca3686
+  sha256: a34af4eb04506e951a560f31a0c9b668d37ca873d4a03a0e6d41ee74d3d76cab
 
 build:
   number: 0
