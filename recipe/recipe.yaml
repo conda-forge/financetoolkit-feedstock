@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: financetoolkit
-  version: "2.4.6"
+  version: "2.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/financetoolkit-${{ version }}.tar.gz
-  sha256: a34af4eb04506e951a560f31a0c9b668d37ca873d4a03a0e6d41ee74d3d76cab
+  sha256: 288d4695b0a614317ada6499ede3f490d686e5ce92cbecec87926475e24ec3a6
 
 build:
   number: 0
@@ -34,7 +34,7 @@ requirements:
     # Not listed but required
     - pyyaml >=6.0
     # Need for python <3.15
-    - python-calamine 
+    - python-calamine
 
 tests:
   - python:
